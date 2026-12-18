@@ -1,0 +1,17 @@
+{
+  "name": "llm-sql-text2sql-semantic-layer",
+  "displayName": "Safe Read-Only Text-to-SQL Agents with Semantic Layer Guardrails (Text-to-SQL Agent chỉ đọc an toàn với lớp bảo vệ Semantic Layer)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/llm-sql-text2sql-semantic-layer",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Safe Read-Only Text-to-SQL Agents with Semantic Layer Guardrails | Text-to-SQL Agent chỉ đọc an toàn với lớp bảo vệ Semantic Layer - Xây dựng Text-to-SQL agent chính xác và chống SQL",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply llm-sql-text2sql-semantic-layer (Text-to-SQL Agent chỉ đọc an toàn với lớp bảo vệ Semantic Layer) to my current task",
+    "Validate inputs and checklist for llm-sql-text2sql-semantic-layer"
+  ]
+}
